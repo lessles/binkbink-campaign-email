@@ -1,0 +1,4 @@
+interface:
+  display_name: "BinkBink 活动邮件"
+  short_description: "Design and deliver themed BinkBink campaign emails"
+  default_prompt: "用 $binkbink-campaign-email 为这次活动设计一封 BinkBink 营销邮件。"
